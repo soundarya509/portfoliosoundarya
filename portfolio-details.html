@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Portfolio Details - Burra Soundarya</title>
+  <meta content="Portfolio project details - Full Stack Developer" name="description">
+
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Poppins:wght@300;400;500;600;700&family=Raleway:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <style>
+    /* ── Tech Badge Pills ── */
+    .tech-badges { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 6px; }
+    .tech-badge {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 20px;
+      background: color-mix(in srgb, var(--accent-color), transparent 88%);
+      color: var(--accent-color);
+      border: 1px solid color-mix(in srgb, var(--accent-color), transparent 65%);
+      letter-spacing: 0.03em;
+    }
+
+    /* ── GitHub Button ── */
+    .github-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #24292e;
+      color: #fff !important;
+      padding: 9px 20px;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none !important;
+      transition: background 0.25s;
+      margin-top: 18px;
+    }
+    .github-btn:hover { background: #444d56; }
+    .github-btn i { font-size: 18px; }
+
+    /* ── Feature list ── */
+    .feature-list { list-style: none; padding: 0; margin: 14px 0 0; }
+    .feature-list li {
+      padding: 5px 0;
+      font-size: 14px;
+      color: color-mix(in srgb, var(--default-color), transparent 20%);
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+    .feature-list li i { color: var(--accent-color); font-size: 16px; margin-top: 1px; flex-shrink: 0; }
+
+    /* ── Info table ── */
+    .portfolio-info ul li { font-size: 14px; }
+    .portfolio-info ul li strong { color: var(--heading-color); min-width: 80px; display: inline-block; }
+
+    /* ── Back btn ── */
+    .back-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      border: 2px solid var(--accent-color);
+      color: var(--accent-color) !important;
+      padding: 8px 22px;
+      border-radius: 30px;
+      font-size: 14px;
+      font-weight: 600;
+      transition: all 0.3s;
+      text-decoration: none !important;
+    }
+    .back-btn:hover { background: var(--accent-color); color: #fff !important; }
+  </style>
+</head>
+
+<body class="portfolio-details-page">
+
+  <!-- Header -->
+  <header id="header" class="header dark-background d-flex flex-column">
+    <i class="header-toggle d-xl-none bi bi-list"></i>
+    <div class="profile-img">
+      <img src="assets/img/myprofilebg.jpg" alt="Burra Soundarya" class="img-fluid rounded-circle">
+    </div>
+    <a href="index.html" class="logo d-flex align-items-center justify-content-center">
+      <h1 class="sitename">Burra Soundarya</h1>
+    </a>
+    <div class="social-links text-center">
+      <a href="#" class="twitter"><i class="bi bi-twitter-x"></i></a>
+      <a href="#" class="facebook"><i class="bi bi-facebook"></i></a>
+      <a href="#" class="instagram"><i class="bi bi-instagram"></i></a>
+      <a href="https://www.linkedin.com/in/soundarya-goud-515572297/" target="_blank" class="linkedin"><i class="bi bi-linkedin"></i></a>
+      <a href="https://github.com/soundarya509" target="_blank" class="github"><i class="bi bi-github"></i></a>
+    </div>
+    <nav id="navmenu" class="navmenu">
+      <ul>
+        <li><a href="index.html#hero"><i class="bi bi-house navicon"></i>Home</a></li>
+        <li><a href="index.html#about"><i class="bi bi-person navicon"></i>About</a></li>
+        <li><a href="index.html#resume"><i class="bi bi-file-earmark-text navicon"></i>Resume</a></li>
+        <li><a href="index.html#portfolio"><i class="bi bi-images navicon"></i>Portfolio</a></li>
+        <li><a href="index.html#skills"><i class="bi bi-code-slash navicon"></i>Skills</a></li>
+        <li><a href="index.html#contact"><i class="bi bi-envelope navicon"></i>Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main">
+
+    <!-- Page Title -->
+    <div class="page-title dark-background">
+      <div class="container d-lg-flex justify-content-between align-items-center">
+        <h1 id="page-title-text">Portfolio Details</h1>
+        <nav class="breadcrumbs">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#portfolio">Portfolio</a></li>
+            <li class="current" id="breadcrumb-current">Project</li>
+          </ol>
+        </nav>
+      </div>
+    </div>
+
+    <!-- Portfolio Details Section -->
+    <section id="portfolio-details" class="portfolio-details section">
+      <div class="container" data-aos="fade-up">
+
+        <div class="row gy-4">
+
+          <!-- Slider -->
+          <div class="col-lg-8">
+            <div class="portfolio-details-slider swiper init-swiper">
+              <script type="application/json" class="swiper-config">
+                {
+                  "loop": true,
+                  "speed": 600,
+                  "autoplay": { "delay": 4000 },
+                  "slidesPerView": "auto",
+                  "pagination": { "el": ".swiper-pagination", "type": "bullets", "clickable": true }
+                }
+              </script>
+              <div class="swiper-wrapper align-items-center" id="slider-wrapper">
+                <!-- Injected by JS -->
+              </div>
+              <div class="swiper-pagination"></div>
+            </div>
+          </div>
+
+          <!-- Info Panel -->
+          <div class="col-lg-4">
+            <div class="portfolio-info" id="project-info">
+              <!-- Injected by JS -->
+            </div>
+            <div class="portfolio-description" id="project-description">
+              <!-- Injected by JS -->
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Back Button -->
+        <div class="text-center mt-5">
+          <a href="index.html#portfolio" class="back-btn">
+            <i class="bi bi-arrow-left"></i> Back to Portfolio
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="footer" class="footer light-background">
+    <div class="container text-center">
+      <p>© 2024 <strong>Burra Soundarya</strong>. All Rights Reserved.</p>
+      <div class="credits">Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a></div>
+    </div>
+  </footer>
+
+  <a href="#" id="scroll-top" class="scroll-top"><i class="bi bi-arrow-up-short"></i></a>
+  <div id="preloader"></div>
+
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+
+  <!-- ✅ Dynamic Project Data & Renderer -->
+  <script>
+  const GITHUB_BASE = "https://github.com/soundarya509";
+
+  const projects = {
+
+    calculator: {
+      title: "Responsive Calculator",
+      category: "Web App",
+      slides: [
+        { src: "./assets/img/portfolio/calculator.jpg", alt: "Calculator App" }
+      ],
+      tech: ["HTML5", "CSS3", "JavaScript", "DOM API"],
+      github: GITHUB_BASE + "/calculator-app",
+      status: "Completed",
+      description: `A clean and fully responsive calculator built with pure HTML, CSS, and JavaScript — no frameworks needed. The UI adapts seamlessly to all screen sizes, from mobile to desktop.`,
+      features: [
+        "Basic arithmetic: addition, subtraction, multiplication, division",
+        "Keyboard input support for faster interaction",
+        "Error handling for invalid operations (e.g., divide by zero)",
+        "Calculation history log to track previous results",
+        "Responsive design — works on all screen sizes"
+      ]
+    },
+
+    facemask: {
+      title: "Face Mask Detection",
+      category: "ML Project",
+      slides: [
+        { src: "./assets/img/portfolio/mask.png",        alt: "Mask Detection - With Mask" },
+        { src: "./assets/img/portfolio/withoutmask.jpg", alt: "No Mask Alert" }
+      ],
+      tech: ["Python", "TensorFlow", "Keras", "OpenCV", "CNN", "NumPy"],
+      github: GITHUB_BASE + "/face-mask-detection",
+      status: "Completed",
+      description: `An AI-powered real-time face mask detection system using a Convolutional Neural Network (CNN). The model was trained on a custom labeled dataset and integrates with a live webcam feed via OpenCV to classify faces as "Mask" or "No Mask" with over 95% accuracy.`,
+      features: [
+        "CNN model trained on custom image dataset",
+        "95%+ classification accuracy on test data",
+        "Real-time detection via live webcam (OpenCV)",
+        "Instant visual alert for no-mask detection",
+        "Data augmentation to improve model generalization"
+      ]
+    },
+
+    jobportal: {
+      title: "Job Portal UI",
+      category: "React App",
+      slides: [
+        { src: "./assets/img/portfolio/jobportal1.png", alt: "Job Portal Home" }
+      ],
+      tech: ["React.js", "REST API", "Axios", "CSS Modules", "React Router"],
+      github: GITHUB_BASE + "/job-portal-ui",
+      status: "Completed",
+      description: `A modern, responsive job portal interface built with React.js during my internship at Bhuvi HR Solutions. Live job listings are fetched from a REST API, enabling candidates to search, filter, and apply in real time.`,
+      features: [
+        "Live job listings fetched via REST API (Axios)",
+        "Search and filter by role, location, and category",
+        "Candidate dashboard to track applications",
+        "Admin panel for posting and managing job listings",
+        "Fully responsive layout using CSS Modules"
+      ]
+    },
+
+    medical: {
+      title: "Medical Image Segmentation",
+      category: "ML Project",
+      slides: [
+        { src: "./assets/img/portfolio/Medical_Image_Segmentation_Pneumothorax_Cover_A4.png", alt: "Pneumothorax Segmentation" }
+      ],
+      tech: ["Python", "U-Net", "PyTorch", "NumPy", "OpenCV", "NIH Dataset"],
+      github: GITHUB_BASE + "/pneumothorax-segmentation",
+      status: "Completed",
+      description: `A deep learning model based on the U-Net architecture designed to automate pixel-level segmentation of pneumothorax regions in chest X-rays. Trained on the NIH Chest X-ray dataset, this project aims to assist radiologists in faster, more accurate diagnosis.`,
+      features: [
+        "U-Net encoder-decoder architecture for pixel segmentation",
+        "Trained on NIH Chest X-ray public dataset",
+        "Image preprocessing & augmentation pipeline",
+        "Dice coefficient & IoU evaluation metrics",
+        "Highlights affected lung regions for radiologist review"
+      ]
+    },
+
+    ecommerce: {
+      title: "E-commerce Platform",
+      category: "Full Stack",
+      slides: [
+        { src: "./assets/img/portfolio/e-commerce.jpg",      alt: "E-commerce Home" },
+        { src: "assets/img/portfolio/ecommerce-admin.jpg",   alt: "Admin Dashboard" },
+        { src: "assets/img/portfolio/ecommerce-cart.jpg",    alt: "Shopping Cart" },
+        { src: "assets/img/portfolio/ecommerce-payment.jpg", alt: "Payment Gateway" }
+      ],
+      tech: ["React.js", "Spring Boot", "MySQL", "JWT Auth", "REST API", "Bootstrap"],
+      github: GITHUB_BASE + "/ecommerce-platform",
+      status: "Completed",
+      description: `A complete full-stack e-commerce solution with a React.js frontend and a Java Spring Boot backend. Users can browse products, manage their cart, and place orders with secure payment processing. An admin panel allows product and order management.`,
+      features: [
+        "JWT-based authentication & role management (user/admin)",
+        "Product listings with search, filter, and sort",
+        "Cart management with real-time price calculation",
+        "Order tracking with status updates",
+        "Admin dashboard for product, order & user management",
+        "Razorpay payment gateway integration"
+      ]
+    },
+
+    musicplayer: {
+      title: "Music Player App",
+      category: "Web App",
+      slides: [
+        { src: "./assets/img/portfolio/product-2.jpg", alt: "Music Player" }
+      ],
+      tech: ["HTML5", "CSS3", "JavaScript", "Web Audio API"],
+      github: GITHUB_BASE + "/music-player",
+      status: "Completed",
+      description: `A browser-based music player built entirely with JavaScript and the Web Audio API — no external libraries. Features animated album art, dynamic progress tracking, and a clean responsive UI that works on all devices.`,
+      features: [
+        "Play, pause, next, previous track controls",
+        "Shuffle and repeat modes",
+        "Dynamic progress bar with seek support",
+        "Animated rotating album art",
+        "Responsive design for mobile and desktop"
+      ]
+    },
+
+    taskmanager: {
+      title: "Task Management App",
+      category: "React App",
+      slides: [
+        { src: "./assets/img/portfolio/task_management_image.jpg", alt: "Task Manager" }
+      ],
+      tech: ["React.js", "Redux", "LocalStorage", "CSS3"],
+      github: GITHUB_BASE + "/task-manager",
+      status: "Completed",
+      description: `A productivity-focused task management application built with React.js and Redux for centralized state management. Users can create, edit, prioritize, and delete tasks, with data persisted in LocalStorage between sessions.`,
+      features: [
+        "Create, edit, delete, and complete tasks",
+        "Priority levels: High, Medium, Low",
+        "Due date setting with overdue alerts",
+        "Filter tasks by status (All / Pending / Completed)",
+        "Data persistence via LocalStorage"
+      ]
+    },
+
+    blog: {
+      title: "Blog Platform",
+      category: "Full Stack",
+      slides: [
+        { src: "./assets/img/portfolio/weather_app_cover (1).jpg", alt: "Blog Platform" }
+      ],
+      tech: ["Spring Boot", "Thymeleaf", "MySQL", "Bootstrap", "Spring Security"],
+      github: GITHUB_BASE + "/blog-platform",
+      status: "Completed",
+      description: `A full-featured blogging platform with a Java Spring Boot backend and server-side Thymeleaf rendering. Authors can publish and manage rich-text blog posts, while readers can browse by category, leave comments, and search content.`,
+      features: [
+        "Create, edit, publish, and delete blog posts",
+        "Rich-text editor with formatting support",
+        "Category tagging and post search",
+        "Comment system with moderation",
+        "User role management (Author / Admin / Reader)"
+      ]
+    },
+
+    weather: {
+      title: "Weather App",
+      category: "Web App",
+      slides: [
+        { src: "./assets/img/portfolio/weather_app_cover (1).jpg", alt: "Weather App" }
+      ],
+      tech: ["HTML5", "CSS3", "JavaScript", "OpenWeatherMap API", "Fetch API"],
+      github: GITHUB_BASE + "/weather-app",
+      status: "Completed",
+      description: `A real-time weather application that fetches live data from the OpenWeatherMap API. Search any city to instantly view current weather conditions plus a 5-day forecast. Background themes change dynamically based on the weather condition.`,
+      features: [
+        "Real-time weather data via OpenWeatherMap API",
+        "Current temperature, humidity, wind speed & condition",
+        "5-day weather forecast display",
+        "Dynamic background themes per weather condition",
+        "Fully responsive — works on mobile and desktop"
+      ]
+    }
+
+  };
+
+  // ── RENDER ────────────────────────────────────────────────────────────────────
+  function renderProject() {
+    const key     = new URLSearchParams(window.location.search).get('project') || 'ecommerce';
+    const p       = projects[key] || projects['ecommerce'];
+
+    // Page meta
+    document.title = p.title + ' — Burra Soundarya';
+    document.getElementById('page-title-text').textContent  = p.title;
+    document.getElementById('breadcrumb-current').textContent = p.title;
+
+    // Slides
+    document.getElementById('slider-wrapper').innerHTML = p.slides.map(s =>
+      `<div class="swiper-slide">
+         <img src="${s.src}" alt="${s.alt}" style="width:100%;border-radius:8px;object-fit:cover;">
+       </div>`
+    ).join('');
+
+    // Tech badges
+    const badges = p.tech.map(t => `<span class="tech-badge">${t}</span>`).join('');
+
+    // Info panel
+    document.getElementById('project-info').innerHTML = `
+      <h3>Project Information</h3>
+      <ul>
+        <li><strong>Category:</strong> ${p.category}</li>
+        <li><strong>Status:</strong> ${p.status}</li>
+        <li style="display:block">
+          <strong>Tech Stack:</strong>
+          <div class="tech-badges mt-2">${badges}</div>
+        </li>
+      </ul>
+      <a href="${p.github}" target="_blank" rel="noopener" class="github-btn">
+        <i class="bi bi-github"></i> View on GitHub
+      </a>`;
+
+    // Features list
+    const featureItems = p.features.map(f =>
+      `<li><i class="bi bi-check-circle-fill"></i>${f}</li>`
+    ).join('');
+
+    // Description
+    document.getElementById('project-description').innerHTML = `
+      <h2>${p.title}</h2>
+      <p>${p.description}</p>
+      <h3 style="font-size:17px;font-weight:700;margin-top:20px;margin-bottom:4px;">Key Features</h3>
+      <ul class="feature-list">${featureItems}</ul>`;
+  }
+
+  document.addEventListener('DOMContentLoaded', renderProject);
+  </script>
+
+</body>
+</html>
